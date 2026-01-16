@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cataleg_musica SYSTEM "cataleg_musica.dtd">
+<cataleg_musica>
+    <llista_artistes>
+        <artista id="a1">
+            <nom>Bruno Mars</nom>
+            <pais>USA</pais>
+            <genere>Pop</genere>
+        </artista>
+        <artista id="a2">
+            <nom>Shakira</nom>
+            <pais>Colòmbia</pais>
+        </artista>
+        <artista id="a3">
+            <nom>Adele</nom>
+            <genere>Pop/Soul</genere>
+        </artista>
+        <artista id="a4">
+            <nom>Ed Sheeran</nom>
+        </artista>
+    </llista_artistes>
+
+    <llista_albumes>
+        <album id="alb1">
+            <titol>24K Magic</titol>
+            <any>2016</any>
+            <artistes>
+                <artista_ref ref="a1"/>
+            </artistes>
+        </album>
+        <album id="alb2">
+            <titol>El Dorado</titol>
+            <any>2017</any>
+            <artistes>
+                <artista_ref ref="a2"/>
+            </artistes>
+        </album>
+        <album id="alb3">
+            <titol>25</titol>
+            <any>2015</any>
+            <artistes>
+                <artista_ref ref="a3"/>
+            </artistes>
+        </album>
+    </llista_albumes>
+
+    <llista_recomanacions_albumes>
+        <recomanacio ref="alb1"/>
+        <recomanacio ref="alb2"/>
+        <recomanacio ref="alb3"/>
+    </llista_recomanacions_albumes>
+
+</cataleg_musica>
